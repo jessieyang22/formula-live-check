@@ -1,0 +1,444 @@
+{
+ "01_01": {
+  "live_cells": 3991,
+  "input": "'DCF Valuation'!E1",
+  "moved_cells": 1,
+  "input_value": 1
+ },
+ "01_03": {
+  "live_cells": 3991,
+  "input": "'DCF Valuation'!E1",
+  "moved_cells": 1,
+  "input_value": 1,
+  "shared_golden_with": "01_01"
+ },
+ "01_04": {
+  "live_cells": 3991,
+  "input": "'DCF Valuation'!E1",
+  "moved_cells": 1,
+  "input_value": 1,
+  "shared_golden_with": "01_01"
+ },
+ "02_02": {
+  "live_cells": 1148,
+  "input": "'IS,BS,CF'!C9",
+  "moved_cells": 21,
+  "input_value": 365
+ },
+ "02_03": {
+  "live_cells": 1148,
+  "input": "'IS,BS,CF'!C9",
+  "moved_cells": 21,
+  "input_value": 365,
+  "shared_golden_with": "02_02"
+ },
+ "03_01": {
+  "live_cells": 28284,
+  "input": "'Macro sheet'!I16",
+  "moved_cells": 1464,
+  "input_value": 1401980
+ },
+ "03_03": {
+  "live_cells": 28284,
+  "input": "'Macro sheet'!I16",
+  "moved_cells": 1464,
+  "input_value": 1401980,
+  "shared_golden_with": "03_01"
+ },
+ "03_04": {
+  "live_cells": 28284,
+  "input": "'Macro sheet'!I16",
+  "moved_cells": 1464,
+  "input_value": 1401980,
+  "shared_golden_with": "03_01"
+ },
+ "03_05": {
+  "live_cells": 28284,
+  "input": "'Macro sheet'!I16",
+  "moved_cells": 1464,
+  "input_value": 1401980,
+  "shared_golden_with": "03_01"
+ },
+ "04_01": {
+  "live_cells": 74635,
+  "input": "'Financials'!J95",
+  "moved_cells": 98,
+  "input_value": 12432
+ },
+ "04_02": {
+  "live_cells": 74636,
+  "input": "'Financials'!J95",
+  "moved_cells": 98,
+  "input_value": 12432
+ },
+ "04_03": {
+  "live_cells": 74636,
+  "input": "'Financials'!J95",
+  "moved_cells": 98,
+  "input_value": 12432,
+  "shared_golden_with": "04_02"
+ },
+ "04_04": {
+  "live_cells": 74636,
+  "input": "'Financials'!J95",
+  "moved_cells": 98,
+  "input_value": 12432,
+  "shared_golden_with": "04_02"
+ },
+ "05_01": {
+  "live_cells": 25566,
+  "input": "'Workings Cost Sheet'!N207",
+  "moved_cells": 526,
+  "input_value": 0.125
+ },
+ "05_02": {
+  "live_cells": 25566,
+  "input": "'Workings Cost Sheet'!N207",
+  "moved_cells": 526,
+  "input_value": 0.125,
+  "shared_golden_with": "05_01"
+ },
+ "05_03": {
+  "live_cells": 25566,
+  "input": "'Workings Cost Sheet'!N207",
+  "moved_cells": 526,
+  "input_value": 0.125,
+  "shared_golden_with": "05_01"
+ },
+ "05_04": {
+  "live_cells": 25566,
+  "input": "'Workings Cost Sheet'!N207",
+  "moved_cells": 526,
+  "input_value": 0.125,
+  "shared_golden_with": "05_01"
+ },
+ "05_05": {
+  "live_cells": 25566,
+  "input": "'Workings Cost Sheet'!N207",
+  "moved_cells": 526,
+  "input_value": 0.125,
+  "shared_golden_with": "05_01"
+ },
+ "06_01": {
+  "live_cells": 23720,
+  "input": "'DCF'!C51",
+  "moved_cells": 7372,
+  "input_value": 0.15
+ },
+ "06_02": {
+  "live_cells": 23720,
+  "input": "'DCF'!C51",
+  "moved_cells": 7372,
+  "input_value": 0.15,
+  "shared_golden_with": "06_01"
+ },
+ "06_03": {
+  "live_cells": 23720,
+  "input": "'DCF'!C51",
+  "moved_cells": 7372,
+  "input_value": 0.15,
+  "shared_golden_with": "06_01"
+ },
+ "06_04": {
+  "live_cells": 23720,
+  "input": "'DCF'!C51",
+  "moved_cells": 7372,
+  "input_value": 0.15,
+  "shared_golden_with": "06_01"
+ },
+ "07_01": {
+  "live_cells": 14044,
+  "input": "'Construction Schedule (1)'!D9",
+  "moved_cells": 1267,
+  "input_value": 4720000
+ },
+ "07_03": {
+  "live_cells": 14044,
+  "input": "'Construction Schedule (1)'!D9",
+  "moved_cells": 1267,
+  "input_value": 4720000,
+  "shared_golden_with": "07_01"
+ },
+ "07_04": {
+  "live_cells": 14044,
+  "input": "'Construction Schedule (1)'!D9",
+  "moved_cells": 1267,
+  "input_value": 4720000,
+  "shared_golden_with": "07_01"
+ },
+ "07_05": {
+  "live_cells": 14044,
+  "input": "'Construction Schedule (1)'!D9",
+  "moved_cells": 1267,
+  "input_value": 4720000,
+  "shared_golden_with": "07_01"
+ },
+ "08_01": {
+  "live_cells": 134179,
+  "input": "'Capex and Debt Assumptions '!D27",
+  "moved_cells": 2589,
+  "input_value": 0.06
+ },
+ "08_02": {
+  "live_cells": 134179,
+  "input": "'Capex and Debt Assumptions '!D27",
+  "moved_cells": 2589,
+  "input_value": 0.06
+ },
+ "08_05": {
+  "live_cells": 134173,
+  "input": "'Capex and Debt Assumptions '!D27",
+  "moved_cells": 2589,
+  "input_value": 0.06
+ },
+ "09_01": {
+  "live_cells": 73090,
+  "input": "'Financials'!J5",
+  "moved_cells": 911,
+  "input_value": 66415
+ },
+ "09_03": {
+  "live_cells": 73090,
+  "input": "'Financials'!J5",
+  "moved_cells": 911,
+  "input_value": 66415,
+  "shared_golden_with": "09_01"
+ },
+ "09_04": {
+  "live_cells": 73090,
+  "input": "'Financials'!J5",
+  "moved_cells": 911,
+  "input_value": 66415,
+  "shared_golden_with": "09_01"
+ },
+ "09_05": {
+  "live_cells": 73090,
+  "input": "'Financials'!J5",
+  "moved_cells": 911,
+  "input_value": 66415,
+  "shared_golden_with": "09_01"
+ },
+ "10_01": {
+  "live_cells": 72996,
+  "input": "'Financials'!J5",
+  "moved_cells": 663,
+  "input_value": 28105.7
+ },
+ "10_02": {
+  "live_cells": 72996,
+  "input": "'Financials'!J5",
+  "moved_cells": 663,
+  "input_value": 28105.7,
+  "shared_golden_with": "10_01"
+ },
+ "10_04": {
+  "live_cells": 72996,
+  "input": "'Financials'!J5",
+  "moved_cells": 663,
+  "input_value": 28105.7,
+  "shared_golden_with": "10_01"
+ },
+ "10_05": {
+  "live_cells": 72996,
+  "input": "'Financials'!J5",
+  "moved_cells": 663,
+  "input_value": 28105.7,
+  "shared_golden_with": "10_01"
+ },
+ "11_05": {
+  "live_cells": 14459,
+  "input": "'Cost Drivers'!I4",
+  "moved_cells": 98,
+  "input_value": 1
+ },
+ "12_02": {
+  "live_cells": 2045,
+  "input": "'WACC'!C13",
+  "moved_cells": 188,
+  "input_value": 0.2527
+ },
+ "12_05": {
+  "live_cells": 2045,
+  "input": "'WACC'!C13",
+  "moved_cells": 188,
+  "input_value": 0.2527,
+  "shared_golden_with": "12_02"
+ },
+ "13_05": {
+  "live_cells": 3224,
+  "input": "'WACC'!C13",
+  "moved_cells": 205,
+  "input_value": 0.2517
+ },
+ "14_01": {
+  "live_cells": 31075,
+  "input": "'Amortization with extra payment'!D4",
+  "moved_cells": 1762,
+  "input_value": 12
+ },
+ "14_02": {
+  "live_cells": 31075,
+  "input": "'Amortization with extra payment'!D4",
+  "moved_cells": 1762,
+  "input_value": 12,
+  "shared_golden_with": "14_01"
+ },
+ "14_03": {
+  "live_cells": 31075,
+  "input": "'Amortization with extra payment'!D4",
+  "moved_cells": 1762,
+  "input_value": 12,
+  "shared_golden_with": "14_01"
+ },
+ "14_04": {
+  "live_cells": 31075,
+  "input": "'Amortization with extra payment'!D4",
+  "moved_cells": 1762,
+  "input_value": 12,
+  "shared_golden_with": "14_01"
+ },
+ "14_05": {
+  "live_cells": 31075,
+  "input": "'Amortization with extra payment'!D4",
+  "moved_cells": 1762,
+  "input_value": 12,
+  "shared_golden_with": "14_01"
+ },
+ "15_01": {
+  "live_cells": 8868,
+  "input": "'Formats'!B4",
+  "moved_cells": 48,
+  "input_value": 2350
+ },
+ "15_02": {
+  "live_cells": 8868,
+  "input": "'Formats'!B4",
+  "moved_cells": 48,
+  "input_value": 2350,
+  "shared_golden_with": "15_01"
+ },
+ "15_03": {
+  "live_cells": 8868,
+  "input": "'Formats'!B4",
+  "moved_cells": 48,
+  "input_value": 2350
+ },
+ "15_04": {
+  "live_cells": 8868,
+  "input": "'Formats'!B4",
+  "moved_cells": 48,
+  "input_value": 2350
+ },
+ "15_05": {
+  "live_cells": 8868,
+  "input": "'Formats'!B4",
+  "moved_cells": 48,
+  "input_value": 2350,
+  "shared_golden_with": "15_04"
+ },
+ "16_01": {
+  "live_cells": 3770,
+  "input": "'Valuation Summary and Football'!D4",
+  "moved_cells": 0,
+  "input_value": 2
+ },
+ "16_02": {
+  "live_cells": 3770,
+  "input": "'Valuation Summary and Football'!D4",
+  "moved_cells": 0,
+  "input_value": 2
+ },
+ "16_05": {
+  "live_cells": 3770,
+  "input": "'Valuation Summary and Football'!D4",
+  "moved_cells": 0,
+  "input_value": 2
+ },
+ "17_04": {
+  "live_cells": 78146,
+  "input": "'Financials'!J5",
+  "moved_cells": 851,
+  "input_value": 49797
+ },
+ "17_05": {
+  "live_cells": 78146,
+  "input": "'Financials'!J5",
+  "moved_cells": 851,
+  "input_value": 49797,
+  "shared_golden_with": "17_04"
+ },
+ "18_01": {
+  "live_cells": 1623,
+  "input": "'Revenue'!B9",
+  "moved_cells": 149,
+  "input_value": 665.367586033695
+ },
+ "18_02": {
+  "live_cells": 1623,
+  "input": "'Revenue'!B9",
+  "moved_cells": 149,
+  "input_value": 665.367586033695,
+  "shared_golden_with": "18_01"
+ },
+ "18_03": {
+  "live_cells": 1623,
+  "input": "'Revenue'!B9",
+  "moved_cells": 149,
+  "input_value": 665.367586033695,
+  "shared_golden_with": "18_01"
+ },
+ "18_04": {
+  "live_cells": 1623,
+  "input": "'Revenue'!B9",
+  "moved_cells": 149,
+  "input_value": 665.367586033695,
+  "shared_golden_with": "18_01"
+ },
+ "18_05": {
+  "live_cells": 1623,
+  "input": "'Revenue'!B9",
+  "moved_cells": 149,
+  "input_value": 665.367586033695,
+  "shared_golden_with": "18_01"
+ },
+ "19_01": {
+  "live_cells": 1736,
+  "input": "'WACC'!C13",
+  "moved_cells": 186,
+  "input_value": 0.2517
+ },
+ "19_04": {
+  "live_cells": 1736,
+  "input": "'WACC'!C13",
+  "moved_cells": 186,
+  "input_value": 0.2517,
+  "shared_golden_with": "19_01"
+ },
+ "19_05": {
+  "live_cells": 1736,
+  "input": "'WACC'!C13",
+  "moved_cells": 186,
+  "input_value": 0.2517,
+  "shared_golden_with": "19_01"
+ },
+ "20_01": {
+  "live_cells": 16864,
+  "input": "'DCF'!C52",
+  "moved_cells": 2975,
+  "input_value": 0.1
+ },
+ "20_04": {
+  "live_cells": 16864,
+  "input": "'DCF'!C52",
+  "moved_cells": 2975,
+  "input_value": 0.1,
+  "shared_golden_with": "20_01"
+ },
+ "20_05": {
+  "live_cells": 16864,
+  "input": "'DCF'!C52",
+  "moved_cells": 2975,
+  "input_value": 0.1,
+  "shared_golden_with": "20_01"
+ }
+}

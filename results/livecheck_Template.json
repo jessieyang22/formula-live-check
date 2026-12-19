@@ -1,0 +1,4867 @@
+{
+ "01_01": {
+  "resaved": {
+   "golden_live_cells": 107,
+   "submission_live": 107,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 107,
+   "submission_live": 0,
+   "submission_hardcoded": 107,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "BondAccounting",
+     "C7",
+     "=$K$7*C16-C8",
+     405.064555233701
+    ],
+    [
+     "BondAccounting",
+     "C9",
+     "=C5-C6-C7-C8",
+     1094.9354447663
+    ],
+    [
+     "BondAccounting",
+     "C10",
+     "=C13*C9",
+     383.227405668205
+    ],
+    [
+     "BondAccounting",
+     "C11",
+     "=C10-C12",
+     525
+    ],
+    [
+     "BondAccounting",
+     "C12",
+     "=-C7*C13",
+     -141.772594331796
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 107,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 107,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_02": {
+  "resaved": {
+   "golden_live_cells": 58,
+   "submission_live": 58,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 58,
+   "submission_live": 0,
+   "submission_hardcoded": 58,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "OID_Bond",
+     "C9",
+     "=$I$10*C20-C10",
+     413.669565112777
+    ],
+    [
+     "OID_Bond",
+     "C11",
+     "=C7-C8-C9-C10",
+     1186.33043488722
+    ],
+    [
+     "OID_Bond",
+     "C12",
+     "=C16*C11",
+     415.215652210528
+    ],
+    [
+     "OID_Bond",
+     "C13",
+     "=C12-C14",
+     560
+    ],
+    [
+     "OID_Bond",
+     "C14",
+     "=-C9*C16",
+     -144.784347789472
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 58,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 58,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_03": {
+  "resaved": {
+   "golden_live_cells": 59,
+   "submission_live": 59,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 59,
+   "submission_live": 0,
+   "submission_hardcoded": 59,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "ZeroCouponBond",
+     "C7",
+     "=$K$8*C16",
+     838.911733014846
+    ],
+    [
+     "ZeroCouponBond",
+     "C9",
+     "=C5-C6-C7-C8",
+     861.088266985154
+    ],
+    [
+     "ZeroCouponBond",
+     "C10",
+     "=C13*C9",
+     301.380893444804
+    ],
+    [
+     "ZeroCouponBond",
+     "C11",
+     "=C10-C12",
+     595
+    ],
+    [
+     "ZeroCouponBond",
+     "C12",
+     "=-C7*C13",
+     -293.619106555196
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 59,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 59,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_04": {
+  "resaved": {
+   "golden_live_cells": 128,
+   "submission_live": 128,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 128,
+   "submission_live": 0,
+   "submission_hardcoded": 128,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "OID_Bond",
+     "C18",
+     "=N3",
+     9420
+    ],
+    [
+     "OID_Bond",
+     "C22",
+     "=SUM(C20:C21)",
+     0
+    ],
+    [
+     "OID_Bond",
+     "C26",
+     "=SUM(C24:C25)",
+     0
+    ],
+    [
+     "OID_Bond",
+     "C33",
+     "=SUM(C31:C32)",
+     9420
+    ],
+    [
+     "OID_Bond",
+     "C35",
+     "=C20",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 128,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 128,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_05": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "01_06": {
+  "resaved": {
+   "golden_live_cells": 138,
+   "submission_live": 138,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 138,
+   "submission_live": 0,
+   "submission_hardcoded": 138,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "BondAccounting",
+     "C8",
+     "=$M$13*C17-C9",
+     -129.34358158332
+    ],
+    [
+     "BondAccounting",
+     "C10",
+     "=C6-C7-C8-C9",
+     679.34358158332
+    ],
+    [
+     "BondAccounting",
+     "C11",
+     "=C14*C10",
+     237.770253554162
+    ],
+    [
+     "BondAccounting",
+     "C12",
+     "=C11-C13",
+     192.5
+    ],
+    [
+     "BondAccounting",
+     "C13",
+     "=-C8*C14",
+     45.2702535541621
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 138,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 138,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_07": {
+  "resaved": {
+   "golden_live_cells": 111,
+   "submission_live": 111,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 111,
+   "submission_live": 0,
+   "submission_hardcoded": 111,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "BondAccounting",
+     "C7",
+     "=$L$12*C16-C8",
+     -212.984835930406
+    ],
+    [
+     "BondAccounting",
+     "C9",
+     "=C5-C6-C7-C8",
+     872.984835930406
+    ],
+    [
+     "BondAccounting",
+     "C10",
+     "=C13*C9",
+     305.544692575642
+    ],
+    [
+     "BondAccounting",
+     "C11",
+     "=C10-C12",
+     231
+    ],
+    [
+     "BondAccounting",
+     "C12",
+     "=-C7*C13",
+     74.5446925756422
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 111,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 111,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_08": {
+  "resaved": {
+   "golden_live_cells": 63,
+   "submission_live": 63,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 63,
+   "submission_live": 0,
+   "submission_hardcoded": 63,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "BondAccounting",
+     "C7",
+     "=$K$9*C16-C8",
+     -192.930198292082
+    ],
+    [
+     "BondAccounting",
+     "C9",
+     "=C5-C6-C7-C8",
+     2792.93019829208
+    ],
+    [
+     "BondAccounting",
+     "C10",
+     "=C9*C13",
+     837.879059487625
+    ],
+    [
+     "BondAccounting",
+     "C11",
+     "=C10-C12",
+     780
+    ],
+    [
+     "BondAccounting",
+     "C12",
+     "=-C7*C13",
+     57.8790594876246
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 63,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 63,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "01_09": {
+  "resaved": {
+   "golden_live_cells": 72,
+   "submission_live": 72,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 72,
+   "submission_live": 0,
+   "submission_hardcoded": 72,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "BondAccounting",
+     "C7",
+     "=$K$7*C16-C8",
+     -283.006689585718
+    ],
+    [
+     "BondAccounting",
+     "C9",
+     "=C5-C6-C7-C8",
+     2183.00668958572
+    ],
+    [
+     "BondAccounting",
+     "C10",
+     "=C13*C9",
+     764.052341355001
+    ],
+    [
+     "BondAccounting",
+     "C11",
+     "=C10-C12",
+     665
+    ],
+    [
+     "BondAccounting",
+     "C12",
+     "=-C7*C13",
+     99.0523413550014
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 72,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 72,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "02_01": {
+  "resaved": {
+   "golden_live_cells": 27,
+   "submission_live": 27,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 27,
+   "submission_live": 0,
+   "submission_hardcoded": 27,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Revenue_Analysis",
+     "C20",
+     "=C8+C9",
+     0.031
+    ],
+    [
+     "Revenue_Analysis",
+     "C22",
+     "=C13*(1+C14)",
+     0.31752
+    ],
+    [
+     "Revenue_Analysis",
+     "C23",
+     "=C14",
+     0.008
+    ],
+    [
+     "Revenue_Analysis",
+     "C25",
+     "=(1+C11)*(1+C23)-1",
+     0.017576
+    ],
+    [
+     "Revenue_Analysis",
+     "C27",
+     "=(1+C20)*(1+C25)-1",
+     0.049120856
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 27,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 27,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "02_02": {
+  "resaved": {
+   "golden_live_cells": 30,
+   "submission_live": 30,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 30,
+   "submission_live": 0,
+   "submission_hardcoded": 30,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtWaterfall",
+     "B8",
+     "=B6*B5",
+     78.4
+    ],
+    [
+     "DebtWaterfall",
+     "B9",
+     "=B4+B7-B8",
+     1311.6
+    ],
+    [
+     "DebtWaterfall",
+     "B13",
+     "=-MIN(B9,B12)",
+     -600
+    ],
+    [
+     "DebtWaterfall",
+     "B14",
+     "=B12+B13",
+     0
+    ],
+    [
+     "DebtWaterfall",
+     "B16",
+     "=B15*AVERAGE(B12:B14)",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 30,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 30,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "02_03": {
+  "resaved": {
+   "golden_live_cells": 49,
+   "submission_live": 49,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 49,
+   "submission_live": 0,
+   "submission_hardcoded": 49,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtWaterfall",
+     "C11",
+     "=C8+C9-(C9*C10)",
+     651.4
+    ],
+    [
+     "DebtWaterfall",
+     "C16",
+     "=-MIN(C11-C30+C15+C23,C14+C15)",
+     -383.6
+    ],
+    [
+     "DebtWaterfall",
+     "C17",
+     "=C14+C15+C16",
+     4306.4
+    ],
+    [
+     "DebtWaterfall",
+     "C19",
+     "=C14*C18",
+     74.4
+    ],
+    [
+     "DebtWaterfall",
+     "C24",
+     "=-MIN(MAX(0,C11-C30+C15+C23+C16),C22+C23)",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 49,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 49,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "02_04": {
+  "resaved": {
+   "golden_live_cells": 46,
+   "submission_live": 46,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 46,
+   "submission_live": 0,
+   "submission_hardcoded": 46,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtWaterfall",
+     "B6",
+     "=B4-B5",
+     800
+    ],
+    [
+     "DebtWaterfall",
+     "B10",
+     "=-MIN(B6,B9)",
+     -800
+    ],
+    [
+     "DebtWaterfall",
+     "B11",
+     "=B9+B10",
+     3000
+    ],
+    [
+     "DebtWaterfall",
+     "B13",
+     "=B12*AVERAGE(B9,B11)",
+     210.8
+    ],
+    [
+     "DebtWaterfall",
+     "B17",
+     "=-MAX(0,MIN(B6+B10,B16))",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 46,
+   "submission_live": 0,
+   "submission_hardcoded": 1,
+   "submission_empty": 45,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtWaterfall",
+     "B10",
+     "=-MIN(B6,B9)",
+     -800
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  }
+ },
+ "02_05": {
+  "resaved": {
+   "golden_live_cells": 72,
+   "submission_live": 72,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 72,
+   "submission_live": 0,
+   "submission_hardcoded": 72,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtWaterfall",
+     "C9",
+     "=C6-C7+C8",
+     1582
+    ],
+    [
+     "DebtWaterfall",
+     "C13",
+     "=-MIN(C9,C12)",
+     -580
+    ],
+    [
+     "DebtWaterfall",
+     "C14",
+     "=C12+C13",
+     0
+    ],
+    [
+     "DebtWaterfall",
+     "C16",
+     "=C15*(C12+C14)/2",
+     15.95
+    ],
+    [
+     "DebtWaterfall",
+     "C17",
+     "=C9+C13",
+     1002
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 72,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 72,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "02_06": {
+  "resaved": {
+   "golden_live_cells": 64,
+   "submission_live": 64,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 64,
+   "submission_live": 0,
+   "submission_hardcoded": 64,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtWaterfall",
+     "B6",
+     "=B10*0.004",
+     74
+    ],
+    [
+     "DebtWaterfall",
+     "B8",
+     "=B5-B6+B7",
+     1401
+    ],
+    [
+     "DebtWaterfall",
+     "B14",
+     "=-MIN(B8,B13)",
+     -1250
+    ],
+    [
+     "DebtWaterfall",
+     "B15",
+     "=B13+B14",
+     0
+    ],
+    [
+     "DebtWaterfall",
+     "B17",
+     "=B16*AVERAGE(B13:B15)",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 64,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 64,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "03_01": {
+  "resaved": {
+   "golden_live_cells": 51,
+   "submission_live": 51,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 51,
+   "submission_live": 0,
+   "submission_hardcoded": 51,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "M&A_Consolidation",
+     "C14",
+     "=SUM(C12:C13)",
+     3400
+    ],
+    [
+     "M&A_Consolidation",
+     "C26",
+     "=C24-C25",
+     600
+    ],
+    [
+     "M&A_Consolidation",
+     "C27",
+     "=C26*0.35",
+     210
+    ],
+    [
+     "M&A_Consolidation",
+     "C28",
+     "=C26-C27",
+     390
+    ],
+    [
+     "M&A_Consolidation",
+     "C30",
+     "=C28-C29",
+     390
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 51,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 51,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "03_02": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "03_03": {
+  "resaved": {
+   "golden_live_cells": 46,
+   "submission_live": 46,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 46,
+   "submission_live": 0,
+   "submission_hardcoded": 46,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Consolidation",
+     "C16",
+     "=SUM(C13:C15)",
+     2200
+    ],
+    [
+     "Consolidation",
+     "C21",
+     "=C16-C18-C19-C20",
+     0
+    ],
+    [
+     "Consolidation",
+     "C28",
+     "=C26-C27",
+     900
+    ],
+    [
+     "Consolidation",
+     "C29",
+     "=C28*0.3",
+     270
+    ],
+    [
+     "Consolidation",
+     "C30",
+     "=C28-C29",
+     630
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 46,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 46,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "03_04": {
+  "resaved": {
+   "golden_live_cells": 43,
+   "submission_live": 43,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 43,
+   "submission_live": 0,
+   "submission_hardcoded": 43,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Consolidation",
+     "C16",
+     "=SUM(C13:C15)",
+     3750
+    ],
+    [
+     "Consolidation",
+     "C21",
+     "=SUM(C18:C20)",
+     3750
+    ],
+    [
+     "Consolidation",
+     "C22",
+     "=C16-C21",
+     0
+    ],
+    [
+     "Consolidation",
+     "C24",
+     "=E20",
+     125
+    ],
+    [
+     "Consolidation",
+     "C25",
+     "=C9-E15",
+     120
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 43,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 43,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "04_03": {
+  "resaved": {
+   "golden_live_cells": 8,
+   "submission_live": 8,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 8,
+   "submission_live": 0,
+   "submission_hardcoded": 8,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "FCF_Calculation",
+     "E33",
+     "=E17*E15",
+     8.441
+    ],
+    [
+     "FCF_Calculation",
+     "E39",
+     "=SUM(E32:E38)",
+     33.42134826
+    ],
+    [
+     "FCF_Calculation",
+     "F15",
+     "=E15+E7*E16-E33",
+     75.8350905
+    ],
+    [
+     "FCF_Calculation",
+     "F33",
+     "=F17*F15",
+     9.10021086
+    ],
+    [
+     "FCF_Calculation",
+     "F39",
+     "=SUM(F32:F38)",
+     34.61072002232
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 8,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 8,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "04_04": {
+  "resaved": {
+   "golden_live_cells": 36,
+   "submission_live": 36,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 36,
+   "submission_live": 0,
+   "submission_hardcoded": 36,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "FCF_Calc",
+     "D13",
+     "=C13",
+     82
+    ],
+    [
+     "FCF_Calc",
+     "D16",
+     "=C13+D14-D25",
+     85.47
+    ],
+    [
+     "FCF_Calc",
+     "D22",
+     "=D8*D9",
+     42.603
+    ],
+    [
+     "FCF_Calc",
+     "D23",
+     "=D22*D10",
+     10.22472
+    ],
+    [
+     "FCF_Calc",
+     "D24",
+     "=D22-D23",
+     32.37828
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 36,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 36,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "05_01": {
+  "resaved": {
+   "golden_live_cells": 60,
+   "submission_live": 60,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 60,
+   "submission_live": 0,
+   "submission_hardcoded": 60,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DeferredTax",
+     "C23",
+     "=SUM(C19:C22)",
+     100
+    ],
+    [
+     "DeferredTax",
+     "C29",
+     "=SUM(C26:C28)",
+     35
+    ],
+    [
+     "DeferredTax",
+     "C33",
+     "=C23-C29-C32",
+     0
+    ],
+    [
+     "DeferredTax",
+     "D12",
+     "=D10-D11",
+     90
+    ],
+    [
+     "DeferredTax",
+     "D13",
+     "=D12*$I$3",
+     31.5
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 60,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 60,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "05_02": {
+  "resaved": {
+   "golden_live_cells": 51,
+   "submission_live": 51,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 51,
+   "submission_live": 0,
+   "submission_hardcoded": 51,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DeferredTax",
+     "D10",
+     "=D8-D9",
+     70
+    ],
+    [
+     "DeferredTax",
+     "D11",
+     "=D10*0.35",
+     24.5
+    ],
+    [
+     "DeferredTax",
+     "D12",
+     "=D10-D11",
+     45.5
+    ],
+    [
+     "DeferredTax",
+     "D15",
+     "=C15+H8-H9-(H8-H9)*0.35",
+     84.5
+    ],
+    [
+     "DeferredTax",
+     "D16",
+     "=C16+((H8-H9)-(D8-D9))*0.35",
+     21
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 51,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 51,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_01": {
+  "resaved": {
+   "golden_live_cells": 40,
+   "submission_live": 40,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 40,
+   "submission_live": 0,
+   "submission_hardcoded": 40,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "ProductRevenue",
+     "D16",
+     "=SUM(D10:D15)",
+     66240
+    ],
+    [
+     "ProductRevenue",
+     "D24",
+     "=SUM(D18:D22)",
+     19205
+    ],
+    [
+     "ProductRevenue",
+     "D31",
+     "=SUM(D25:D28)",
+     12075
+    ],
+    [
+     "ProductRevenue",
+     "D39",
+     "=SUM(D32:D38)",
+     16100
+    ],
+    [
+     "ProductRevenue",
+     "D41",
+     "=D16+D24+D31+D39",
+     113620
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 40,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 40,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_02": {
+  "resaved": {
+   "golden_live_cells": 56,
+   "submission_live": 56,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 56,
+   "submission_live": 0,
+   "submission_hardcoded": 56,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WC_Forecast",
+     "C24",
+     "=C14",
+     1800
+    ],
+    [
+     "WC_Forecast",
+     "C25",
+     "=C15",
+     1450
+    ],
+    [
+     "WC_Forecast",
+     "C26",
+     "=C16",
+     1200
+    ],
+    [
+     "WC_Forecast",
+     "C29",
+     "=-(C24-C14)",
+     0
+    ],
+    [
+     "WC_Forecast",
+     "C30",
+     "=-(C25-C15)",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 56,
+   "submission_live": 12,
+   "submission_hardcoded": 0,
+   "submission_empty": 44,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.2143,
+   "passed": true
+  }
+ },
+ "06_03": {
+  "resaved": {
+   "golden_live_cells": 131,
+   "submission_live": 131,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 131,
+   "submission_live": 0,
+   "submission_hardcoded": 131,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "iPhone_Revenue_Build",
+     "C17",
+     "=SUM(C11:C16)",
+     49.5
+    ],
+    [
+     "iPhone_Revenue_Build",
+     "C37",
+     "=C11*C22/1000",
+     17.0258
+    ],
+    [
+     "iPhone_Revenue_Build",
+     "C38",
+     "=C12*C23/1000",
+     12.3782
+    ],
+    [
+     "iPhone_Revenue_Build",
+     "C39",
+     "=C13*C24/1000",
+     7.5905
+    ],
+    [
+     "iPhone_Revenue_Build",
+     "C40",
+     "=C14*C25/1000",
+     5.1789
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 131,
+   "submission_live": 4,
+   "submission_hardcoded": 0,
+   "submission_empty": 127,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0305,
+   "passed": true
+  }
+ },
+ "06_05": {
+  "resaved": {
+   "golden_live_cells": 24,
+   "submission_live": 24,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 24,
+   "submission_live": 0,
+   "submission_hardcoded": 24,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WorkingCapital",
+     "C11",
+     "=C7*(1+C10)",
+     14697
+    ],
+    [
+     "WorkingCapital",
+     "C22",
+     "=C11*C15/90",
+     6858.6
+    ],
+    [
+     "WorkingCapital",
+     "C23",
+     "=C11*C16/90",
+     6205.4
+    ],
+    [
+     "WorkingCapital",
+     "C24",
+     "=C11*C17/90",
+     8491.6
+    ],
+    [
+     "WorkingCapital",
+     "C26",
+     "=C22+C23-C24",
+     4572.4
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 24,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 24,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_06": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "06_08": {
+  "resaved": {
+   "golden_live_cells": 36,
+   "submission_live": 36,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 36,
+   "submission_live": 0,
+   "submission_hardcoded": 36,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WorkingCapital_Forecast",
+     "C15",
+     "=(C6/365)*C10",
+     4746.57534246575
+    ],
+    [
+     "WorkingCapital_Forecast",
+     "C16",
+     "=(C7/365)*C11",
+     591.780821917808
+    ],
+    [
+     "WorkingCapital_Forecast",
+     "C17",
+     "=(C7/365)*C12",
+     493.150684931507
+    ],
+    [
+     "WorkingCapital_Forecast",
+     "C26",
+     "=C10+C11-C12",
+     50
+    ],
+    [
+     "WorkingCapital_Forecast",
+     "D15",
+     "=(D6/365)*D10",
+     5562.7397260274
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 36,
+   "submission_live": 0,
+   "submission_hardcoded": 1,
+   "submission_empty": 35,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WorkingCapital_Forecast",
+     "D20",
+     "=-(D15-C15)",
+     -816.16
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  }
+ },
+ "06_11": {
+  "resaved": {
+   "golden_live_cells": 17,
+   "submission_live": 17,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 17,
+   "submission_live": 0,
+   "submission_hardcoded": 17,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WC_Forecast",
+     "F9",
+     "=E9*(1+F10)",
+     7592.55
+    ],
+    [
+     "WC_Forecast",
+     "F11",
+     "=F9*F12",
+     4175.9025
+    ],
+    [
+     "WC_Forecast",
+     "G9",
+     "=F9*(1+G10)",
+     7843.10415
+    ],
+    [
+     "WC_Forecast",
+     "G11",
+     "=G9*G12",
+     4313.7072825
+    ],
+    [
+     "WC_Forecast",
+     "C13",
+     "=C9-C11",
+     13160
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 17,
+   "submission_live": 2,
+   "submission_hardcoded": 2,
+   "submission_empty": 13,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WC_Forecast",
+     "F25",
+     "=E25",
+     5920
+    ],
+    [
+     "WC_Forecast",
+     "G25",
+     "=F25",
+     5920
+    ]
+   ],
+   "live_share": 0.1176,
+   "passed": false
+  }
+ },
+ "06_12": {
+  "resaved": {
+   "golden_live_cells": 30,
+   "submission_live": 30,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 30,
+   "submission_live": 0,
+   "submission_hardcoded": 30,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "CashFlow_Build",
+     "I9",
+     "=C18",
+     603
+    ],
+    [
+     "CashFlow_Build",
+     "I11",
+     "=C24",
+     185
+    ],
+    [
+     "CashFlow_Build",
+     "I12",
+     "=(I10-D10)*$C$27",
+     -570
+    ],
+    [
+     "CashFlow_Build",
+     "I13",
+     "=C29",
+     380
+    ],
+    [
+     "CashFlow_Build",
+     "I14",
+     "=I9+I11+I12+I13",
+     598
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 30,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 30,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_14": {
+  "resaved": {
+   "golden_live_cells": 68,
+   "submission_live": 68,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 68,
+   "submission_live": 0,
+   "submission_hardcoded": 68,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "SegmentRevenue",
+     "C11",
+     "=C9*C10/1000",
+     606.25
+    ],
+    [
+     "SegmentRevenue",
+     "C18",
+     "=C16*C17/1000",
+     288.85
+    ],
+    [
+     "SegmentRevenue",
+     "C23",
+     "=C11+C18",
+     895.1
+    ],
+    [
+     "SegmentRevenue",
+     "D11",
+     "=D9*D10/1000",
+     544.32
+    ],
+    [
+     "SegmentRevenue",
+     "D12",
+     "=(D11/C11)-1",
+     -0.102152577319588
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 68,
+   "submission_live": 8,
+   "submission_hardcoded": 0,
+   "submission_empty": 60,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.1176,
+   "passed": true
+  }
+ },
+ "06_15": {
+  "resaved": {
+   "golden_live_cells": 41,
+   "submission_live": 41,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 41,
+   "submission_live": 0,
+   "submission_hardcoded": 41,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WorkingCapital",
+     "C17",
+     "=C7*(C10/90)",
+     2893.33333333333
+    ],
+    [
+     "WorkingCapital",
+     "C18",
+     "=C6*(C11/90)",
+     3305.55555555556
+    ],
+    [
+     "WorkingCapital",
+     "C19",
+     "=C7*(C12/90)",
+     3788.88888888889
+    ],
+    [
+     "WorkingCapital",
+     "C20",
+     "=C7*C13",
+     1736
+    ],
+    [
+     "WorkingCapital",
+     "C22",
+     "=C17+C18-C19-C20",
+     673.999999999999
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 41,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 41,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_19": {
+  "resaved": {
+   "golden_live_cells": 105,
+   "submission_live": 105,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 105,
+   "submission_live": 0,
+   "submission_hardcoded": 105,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "IncomeStatement",
+     "B10",
+     "=(B8-B59)/B59",
+     0.0761821366024519
+    ],
+    [
+     "IncomeStatement",
+     "B13",
+     "=B12/B8",
+     0.481692432872254
+    ],
+    [
+     "IncomeStatement",
+     "B15",
+     "=B8-B12",
+     127.4
+    ],
+    [
+     "IncomeStatement",
+     "B16",
+     "=B15/B8",
+     0.518307567127746
+    ],
+    [
+     "IncomeStatement",
+     "B19",
+     "=B18/B8",
+     0.172904800650936
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 105,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 105,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_20": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "06_21": {
+  "resaved": {
+   "golden_live_cells": 27,
+   "submission_live": 27,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 27,
+   "submission_live": 0,
+   "submission_hardcoded": 27,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WorkingCapital",
+     "E19",
+     "=E10*(E14/365)",
+     560.876712328767
+    ],
+    [
+     "WorkingCapital",
+     "E20",
+     "=E11*(E15/365)",
+     1079.65753424658
+    ],
+    [
+     "WorkingCapital",
+     "E21",
+     "=E11*(E16/365)",
+     961.876712328767
+    ],
+    [
+     "WorkingCapital",
+     "E23",
+     "=E19+E20-E21",
+     678.657534246575
+    ],
+    [
+     "WorkingCapital",
+     "E27",
+     "=-(E19-D19)",
+     -76.8767123287671
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 27,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 27,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_22": {
+  "resaved": {
+   "golden_live_cells": 42,
+   "submission_live": 42,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 42,
+   "submission_live": 0,
+   "submission_hardcoded": 42,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RevenueBuild",
+     "D17",
+     "=D14*D15*(1+D12)",
+     6952073.985
+    ],
+    [
+     "RevenueBuild",
+     "D20",
+     "=D15*D25",
+     106.638
+    ],
+    [
+     "RevenueBuild",
+     "D21",
+     "=D19*D20",
+     233004.03
+    ],
+    [
+     "RevenueBuild",
+     "D23",
+     "=D17+D21",
+     7185078.015
+    ],
+    [
+     "RevenueBuild",
+     "D41",
+     "=(D36+D35)/2",
+     33285
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 42,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 42,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_23": {
+  "resaved": {
+   "golden_live_cells": 56,
+   "submission_live": 56,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 56,
+   "submission_live": 0,
+   "submission_hardcoded": 56,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "WorkingCapital",
+     "D27",
+     "=(D12/365)*D20",
+     591.780821917808
+    ],
+    [
+     "WorkingCapital",
+     "D28",
+     "=(D15/365)*D21",
+     887.671232876712
+    ],
+    [
+     "WorkingCapital",
+     "D29",
+     "=(D15/365)*D22",
+     591.780821917808
+    ],
+    [
+     "WorkingCapital",
+     "D37",
+     "=D36-D34-D35",
+     0
+    ],
+    [
+     "WorkingCapital",
+     "D48",
+     "=-D34",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 56,
+   "submission_live": 4,
+   "submission_hardcoded": 0,
+   "submission_empty": 52,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0714,
+   "passed": true
+  }
+ },
+ "06_24": {
+  "resaved": {
+   "golden_live_cells": 39,
+   "submission_live": 39,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 39,
+   "submission_live": 0,
+   "submission_hardcoded": 39,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RevenueBuild",
+     "C14",
+     "=C11+C12-C13",
+     145
+    ],
+    [
+     "RevenueBuild",
+     "C16",
+     "=(C11+C14)/2",
+     143.5
+    ],
+    [
+     "RevenueBuild",
+     "C29",
+     "=C16*C17*(1+C21)",
+     650.916
+    ],
+    [
+     "RevenueBuild",
+     "C30",
+     "=C22*C24",
+     11.2
+    ],
+    [
+     "RevenueBuild",
+     "C32",
+     "=C29+C30",
+     662.116
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 39,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 39,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "06_25": {
+  "resaved": {
+   "golden_live_cells": 1,
+   "submission_live": 1,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 1,
+   "submission_live": 0,
+   "submission_hardcoded": 1,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RevenueDrivers",
+     "H50",
+     "=D50+E50+F50+G50",
+     21850
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 1,
+   "submission_live": 1,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "07_02": {
+  "resaved": {
+   "golden_live_cells": 45,
+   "submission_live": 45,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 45,
+   "submission_live": 0,
+   "submission_hardcoded": 45,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "EquityMethod",
+     "D13",
+     "=D9*D8",
+     4500
+    ],
+    [
+     "EquityMethod",
+     "D14",
+     "=D10-D13",
+     1500
+    ],
+    [
+     "EquityMethod",
+     "D27",
+     "=SUM(D21:D26)",
+     160000
+    ],
+    [
+     "EquityMethod",
+     "D33",
+     "=SUM(D30:D32)",
+     160000
+    ],
+    [
+     "EquityMethod",
+     "D44",
+     "=D42-D43",
+     110000
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 45,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 45,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "07_03": {
+  "resaved": {
+   "golden_live_cells": 58,
+   "submission_live": 58,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 58,
+   "submission_live": 0,
+   "submission_hardcoded": 58,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "EquityMethod",
+     "C11",
+     "=C8*C7",
+     4.5
+    ],
+    [
+     "EquityMethod",
+     "C12",
+     "=C9-C11",
+     7.5
+    ],
+    [
+     "EquityMethod",
+     "C17",
+     "=C12-C15",
+     3.3
+    ],
+    [
+     "EquityMethod",
+     "C27",
+     "=SUM(C22:C26)",
+     280
+    ],
+    [
+     "EquityMethod",
+     "C32",
+     "=C27-C29-C30-C31",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 58,
+   "submission_live": 0,
+   "submission_hardcoded": 58,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "EquityMethod",
+     "C11",
+     "=C8*C7",
+     0
+    ],
+    [
+     "EquityMethod",
+     "C12",
+     "=C9-C11",
+     0
+    ],
+    [
+     "EquityMethod",
+     "C17",
+     "=C12-C15",
+     0
+    ],
+    [
+     "EquityMethod",
+     "C27",
+     "=SUM(C22:C26)",
+     0
+    ],
+    [
+     "EquityMethod",
+     "C32",
+     "=C27-C29-C30-C31",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  }
+ },
+ "08_01": {
+  "resaved": {
+   "golden_live_cells": 40,
+   "submission_live": 40,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 40,
+   "submission_live": 0,
+   "submission_hardcoded": 40,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtSchedule",
+     "C7",
+     "=($J$8*(1+$J$3/2)-C20-C15+C12)/(1-$J$3/2)",
+     1771.96401028278
+    ],
+    [
+     "DebtSchedule",
+     "C8",
+     "=$J$9+J13+J14",
+     2800
+    ],
+    [
+     "DebtSchedule",
+     "C9",
+     "=$J$10",
+     980
+    ],
+    [
+     "DebtSchedule",
+     "C11",
+     "=($J$8+C7)/2*$J$3",
+     99.6040102827763
+    ],
+    [
+     "DebtSchedule",
+     "C12",
+     "=($J$9+C8)/2*$J$4",
+     195
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 40,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 40,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "08_02": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "08_03": {
+  "resaved": {
+   "golden_live_cells": 60,
+   "submission_live": 60,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 60,
+   "submission_live": 0,
+   "submission_hardcoded": 60,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "IncomeProjection",
+     "C9",
+     "=-C31*C8",
+     -26757.5
+    ],
+    [
+     "IncomeProjection",
+     "C10",
+     "=-C32*C8",
+     -5852
+    ],
+    [
+     "IncomeProjection",
+     "C11",
+     "=SUM(C8:C10)",
+     5890.5
+    ],
+    [
+     "IncomeProjection",
+     "C13",
+     "=-C33",
+     -1325.5
+    ],
+    [
+     "IncomeProjection",
+     "C14",
+     "=-C34",
+     -425
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 60,
+   "submission_live": 0,
+   "submission_hardcoded": 1,
+   "submission_empty": 59,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "IncomeProjection",
+     "C9",
+     "=-C31*C8",
+     -26757.5
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  }
+ },
+ "09_01": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "09_02": {
+  "resaved": {
+   "golden_live_cells": 198,
+   "submission_live": 198,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 198,
+   "submission_live": 0,
+   "submission_hardcoded": 198,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtSchedule",
+     "C9",
+     "=SharedData!C6",
+     55
+    ],
+    [
+     "DebtSchedule",
+     "C10",
+     "=-C23",
+     -5.4
+    ],
+    [
+     "DebtSchedule",
+     "C11",
+     "=-C29",
+     -5.6
+    ],
+    [
+     "DebtSchedule",
+     "C12",
+     "=-C35",
+     -5.5
+    ],
+    [
+     "DebtSchedule",
+     "C13",
+     "=-SharedData!C9*SUM(C9:C12)",
+     -9.625
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 198,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 198,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "09_03": {
+  "resaved": {
+   "golden_live_cells": 73,
+   "submission_live": 73,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 73,
+   "submission_live": 0,
+   "submission_hardcoded": 73,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Sheet",
+     "D10",
+     "=D24",
+     -11.7
+    ],
+    [
+     "Sheet",
+     "D11",
+     "=D32",
+     -5.4
+    ],
+    [
+     "Sheet",
+     "D12",
+     "=-(D9+D10+D11)*$D$35",
+     -18.36
+    ],
+    [
+     "Sheet",
+     "D15",
+     "=D9+D10+D11+D12+D13+D14",
+     21.44
+    ],
+    [
+     "Sheet",
+     "D19",
+     "=-$D$36*$D$18",
+     -21.6
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 73,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 73,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "10_02": {
+  "resaved": {
+   "golden_live_cells": 27,
+   "submission_live": 27,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 27,
+   "submission_live": 0,
+   "submission_hardcoded": 27,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "EPS_Accretion",
+     "C24",
+     "=C22/C10",
+     0.899682251475261
+    ],
+    [
+     "EPS_Accretion",
+     "C25",
+     "=C23/D10",
+     0.5
+    ],
+    [
+     "EPS_Accretion",
+     "C28",
+     "=C22",
+     198.2
+    ],
+    [
+     "EPS_Accretion",
+     "C29",
+     "=C23",
+     56.3
+    ],
+    [
+     "EPS_Accretion",
+     "C30",
+     "=D19*(1-D17)",
+     34.125
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 27,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 27,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "11_02": {
+  "resaved": {
+   "golden_live_cells": 48,
+   "submission_live": 48,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 48,
+   "submission_live": 0,
+   "submission_hardcoded": 48,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "PPA",
+     "D13",
+     "=-(D11+D12)*F13",
+     -147
+    ],
+    [
+     "PPA",
+     "D14",
+     "=D9-D10+D11+D12+D13",
+     784.8
+    ],
+    [
+     "PPA",
+     "D16",
+     "=D7-D14",
+     1065.7
+    ],
+    [
+     "PPA",
+     "D22",
+     "=D11",
+     145
+    ],
+    [
+     "PPA",
+     "D23",
+     "=-D11/I24",
+     -14.5
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 48,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 48,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "11_03": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "11_04": {
+  "resaved": {
+   "golden_live_cells": 28,
+   "submission_live": 28,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 28,
+   "submission_live": 0,
+   "submission_hardcoded": 28,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "PPA",
+     "C18",
+     "=-(C13+C14)*C15",
+     -131.6
+    ],
+    [
+     "PPA",
+     "C19",
+     "=C9+C10+C13+C14+C18",
+     733.4
+    ],
+    [
+     "PPA",
+     "C20",
+     "=C6-C19",
+     1116.6
+    ],
+    [
+     "PPA",
+     "C26",
+     "=-C13/C25",
+     -7.5
+    ],
+    [
+     "PPA",
+     "C30",
+     "=-C14/C29",
+     -8
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 28,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 28,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "13_01": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "13_02": {
+  "resaved": {
+   "golden_live_cells": 74,
+   "submission_live": 74,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 74,
+   "submission_live": 0,
+   "submission_hardcoded": 74,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Financial_Normalization",
+     "C9",
+     "=C8",
+     128.3
+    ],
+    [
+     "Financial_Normalization",
+     "C10",
+     "=C7-C9",
+     157.2
+    ],
+    [
+     "Financial_Normalization",
+     "C12",
+     "=C11",
+     42.8
+    ],
+    [
+     "Financial_Normalization",
+     "C13",
+     "=C10-C12",
+     114.4
+    ],
+    [
+     "Financial_Normalization",
+     "C15",
+     "=C13-C14",
+     105.9
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 74,
+   "submission_live": 0,
+   "submission_hardcoded": 6,
+   "submission_empty": 68,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Financial_Normalization",
+     "C26",
+     "=C16/C15",
+     0.25
+    ],
+    [
+     "Financial_Normalization",
+     "D26",
+     "=D16/D15",
+     0.27
+    ],
+    [
+     "Financial_Normalization",
+     "E26",
+     "=E16/E15",
+     0.26
+    ],
+    [
+     "Financial_Normalization",
+     "F26",
+     "=AVERAGE(C26:E26)",
+     0.26
+    ],
+    [
+     "Financial_Normalization",
+     "G26",
+     "=F26",
+     0.26
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  }
+ },
+ "13_03": {
+  "resaved": {
+   "golden_live_cells": 83,
+   "submission_live": 83,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 83,
+   "submission_live": 0,
+   "submission_hardcoded": 83,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "FinancialNormalization",
+     "C25",
+     "=C8",
+     320
+    ],
+    [
+     "FinancialNormalization",
+     "C26",
+     "=C9",
+     166
+    ],
+    [
+     "FinancialNormalization",
+     "C27",
+     "=C25-C26",
+     154
+    ],
+    [
+     "FinancialNormalization",
+     "C28",
+     "=C10",
+     48
+    ],
+    [
+     "FinancialNormalization",
+     "C29",
+     "=C27-C28",
+     106
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 83,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 83,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "13_04": {
+  "resaved": {
+   "golden_live_cells": 66,
+   "submission_live": 66,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 66,
+   "submission_live": 0,
+   "submission_hardcoded": 66,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Normalize_Adjustments",
+     "C8",
+     "=C6-C7",
+     135
+    ],
+    [
+     "Normalize_Adjustments",
+     "C10",
+     "=C8-C9",
+     83
+    ],
+    [
+     "Normalize_Adjustments",
+     "C12",
+     "=C10-C11",
+     75
+    ],
+    [
+     "Normalize_Adjustments",
+     "C14",
+     "=C12-C13",
+     57
+    ],
+    [
+     "Normalize_Adjustments",
+     "C16",
+     "=C14/C17",
+     0.670588235294118
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 66,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 66,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "13_05": {
+  "resaved": {
+   "golden_live_cells": 74,
+   "submission_live": 74,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 74,
+   "submission_live": 0,
+   "submission_hardcoded": 74,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Normalize",
+     "C8",
+     "=C33-22",
+     120
+    ],
+    [
+     "Normalize",
+     "C9",
+     "=C7-C8",
+     165
+    ],
+    [
+     "Normalize",
+     "C10",
+     "=C34",
+     62
+    ],
+    [
+     "Normalize",
+     "C11",
+     "=C9-C10",
+     103
+    ],
+    [
+     "Normalize",
+     "C13",
+     "=C11-C12",
+     91
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 74,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 74,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "13_06": {
+  "resaved": {
+   "golden_live_cells": 84,
+   "submission_live": 84,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 84,
+   "submission_live": 0,
+   "submission_hardcoded": 84,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "FinancialNormalization",
+     "D14",
+     "=D9-D10",
+     210
+    ],
+    [
+     "FinancialNormalization",
+     "D15",
+     "=D8-D14",
+     210
+    ],
+    [
+     "FinancialNormalization",
+     "D21",
+     "=D16+D17",
+     69
+    ],
+    [
+     "FinancialNormalization",
+     "D22",
+     "=D15-D21",
+     141
+    ],
+    [
+     "FinancialNormalization",
+     "D24",
+     "=D22+D23",
+     156
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 84,
+   "submission_live": 9,
+   "submission_hardcoded": 0,
+   "submission_empty": 75,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.1071,
+   "passed": true
+  }
+ },
+ "13_07": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "13_08": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "14_01": {
+  "resaved": {
+   "golden_live_cells": 131,
+   "submission_live": 131,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 131,
+   "submission_live": 0,
+   "submission_hardcoded": 131,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DCF_Analysis",
+     "C32",
+     "=D60",
+     2452466.15
+    ],
+    [
+     "DCF_Analysis",
+     "C33",
+     "=C32/C10",
+     44590293.6363636
+    ],
+    [
+     "DCF_Analysis",
+     "C34",
+     "=C33*(1+C12)",
+     45705050.9772727
+    ],
+    [
+     "DCF_Analysis",
+     "C37",
+     "=M60",
+     3437142.34604648
+    ],
+    [
+     "DCF_Analysis",
+     "C38",
+     "=C37/C11",
+     57285705.7674413
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 131,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 131,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "14_02": {
+  "resaved": {
+   "golden_live_cells": 83,
+   "submission_live": 83,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 83,
+   "submission_live": 0,
+   "submission_hardcoded": 83,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "OpEx_Projection",
+     "D20",
+     "=SUM(D15:D19)",
+     876200
+    ],
+    [
+     "OpEx_Projection",
+     "D25",
+     "=SUM(D23:D24)",
+     642100
+    ],
+    [
+     "OpEx_Projection",
+     "D27",
+     "=D20+D25",
+     1518300
+    ],
+    [
+     "OpEx_Projection",
+     "E15",
+     "=D15*(1+$C$8)/4",
+     36731.1875
+    ],
+    [
+     "OpEx_Projection",
+     "E16",
+     "=D16*(1+$C$8)/4",
+     24676.75
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 83,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 83,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "14_03": {
+  "resaved": {
+   "golden_live_cells": 55,
+   "submission_live": 55,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 55,
+   "submission_live": 0,
+   "submission_hardcoded": 55,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "NOI_Projection",
+     "C15",
+     "=-C16*$C$32",
+     -81765
+    ],
+    [
+     "NOI_Projection",
+     "C16",
+     "=SUM(C12:C14)",
+     1817000
+    ],
+    [
+     "NOI_Projection",
+     "C21",
+     "=(C16+C15)*0.03",
+     52057.05
+    ],
+    [
+     "NOI_Projection",
+     "C22",
+     "=SUM(C18:C21)",
+     626257.05
+    ],
+    [
+     "NOI_Projection",
+     "C23",
+     "=C16+C15-C22",
+     1108977.95
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 55,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 55,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "14_04": {
+  "resaved": {
+   "golden_live_cells": 71,
+   "submission_live": 71,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 71,
+   "submission_live": 0,
+   "submission_hardcoded": 71,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "OpEx_Projection",
+     "C34",
+     "=C18*(1+C$10)",
+     198240
+    ],
+    [
+     "OpEx_Projection",
+     "C35",
+     "=C19*(1+C$10)",
+     99120
+    ],
+    [
+     "OpEx_Projection",
+     "C36",
+     "=C20*(1+C$10)",
+     74340
+    ],
+    [
+     "OpEx_Projection",
+     "C37",
+     "=C21*(1+C$10)",
+     429520
+    ],
+    [
+     "OpEx_Projection",
+     "C38",
+     "=C22*(1+C$10)",
+     264320
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 71,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 71,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "14_05": {
+  "resaved": {
+   "golden_live_cells": 65,
+   "submission_live": 65,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 65,
+   "submission_live": 0,
+   "submission_hardcoded": 65,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "NOI_Projection",
+     "C35",
+     "=C22",
+     4850000
+    ],
+    [
+     "NOI_Projection",
+     "C36",
+     "=C35*(1+C10)",
+     4983375
+    ],
+    [
+     "NOI_Projection",
+     "C37",
+     "=C36*(1+C10)",
+     5120417.8125
+    ],
+    [
+     "NOI_Projection",
+     "C38",
+     "=C37*(1+C10)",
+     5261229.30234375
+    ],
+    [
+     "NOI_Projection",
+     "C39",
+     "=C38*(1+C10)",
+     5405913.1081582
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 65,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 65,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "14_06": {
+  "resaved": {
+   "golden_live_cells": 42,
+   "submission_live": 42,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 42,
+   "submission_live": 0,
+   "submission_hardcoded": 42,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "OpEx_Projection",
+     "C28",
+     "=C13+C14+(C15*C5)+C16+C17+C18+C19",
+     1823000
+    ],
+    [
+     "OpEx_Projection",
+     "C29",
+     "=C28*(1+$C$7)",
+     1881336
+    ],
+    [
+     "OpEx_Projection",
+     "C30",
+     "=C29*(1+$C$7)",
+     1941538.752
+    ],
+    [
+     "OpEx_Projection",
+     "C31",
+     "=C30*(1+$C$7)",
+     2003667.992064
+    ],
+    [
+     "OpEx_Projection",
+     "C32",
+     "=C31*(1+$C$7)",
+     2067785.36781005
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 42,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 42,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "14_07": {
+  "resaved": {
+   "golden_live_cells": 46,
+   "submission_live": 46,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 46,
+   "submission_live": 0,
+   "submission_hardcoded": 46,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "C9",
+     "=C7*C8",
+     30160
+    ],
+    [
+     "RentRoll",
+     "C11",
+     "=C10/C8",
+     3.55769230769231
+    ],
+    [
+     "RentRoll",
+     "C13",
+     "=C12/C8",
+     3.45288461538462
+    ],
+    [
+     "RentRoll",
+     "C15",
+     "=C14/C7",
+     0.931034482758621
+    ],
+    [
+     "RentRoll",
+     "C17",
+     "=C7*C10*12",
+     1287600
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 46,
+   "submission_live": 26,
+   "submission_hardcoded": 0,
+   "submission_empty": 20,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.5652,
+   "passed": true
+  }
+ },
+ "14_09": {
+  "resaved": {
+   "golden_live_cells": 69,
+   "submission_live": 69,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 69,
+   "submission_live": 0,
+   "submission_hardcoded": 69,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Revenue_Projection",
+     "D32",
+     "=C7",
+     6750000
+    ],
+    [
+     "Revenue_Projection",
+     "D33",
+     "=-D32*$C$12",
+     -101250
+    ],
+    [
+     "Revenue_Projection",
+     "D34",
+     "=-D32*$C$13",
+     -202500
+    ],
+    [
+     "Revenue_Projection",
+     "D35",
+     "=SUM(D32:D34)",
+     6446250
+    ],
+    [
+     "Revenue_Projection",
+     "D38",
+     "=C17",
+     185000
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 69,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 69,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "15_01": {
+  "resaved": {
+   "golden_live_cells": 21,
+   "submission_live": 21,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 21,
+   "submission_live": 0,
+   "submission_hardcoded": 21,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DebtAnalysis",
+     "C27",
+     "=C20*C7",
+     84000000
+    ],
+    [
+     "DebtAnalysis",
+     "C28",
+     "=-PV(C10/12,C12,C16/12/C21)",
+     67130386.0030373
+    ],
+    [
+     "DebtAnalysis",
+     "C29",
+     "=C16/C22",
+     72941176.4705882
+    ],
+    [
+     "DebtAnalysis",
+     "C30",
+     "=MIN(C27:C29)",
+     67130386.0030373
+    ],
+    [
+     "DebtAnalysis",
+     "C35",
+     "=C30*C10/12",
+     349637.427099153
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 21,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 21,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "15_02": {
+  "resaved": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "unchanged": {
+   "golden_live_cells": 0,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  }
+ },
+ "15_03": {
+  "resaved": {
+   "golden_live_cells": 17,
+   "submission_live": 17,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 17,
+   "submission_live": 0,
+   "submission_hardcoded": 17,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "LoanSizing",
+     "C30",
+     "=C24+C25+C26+C28",
+     5765000
+    ],
+    [
+     "LoanSizing",
+     "C38",
+     "=C8*(1+C9)",
+     111212500
+    ],
+    [
+     "LoanSizing",
+     "C39",
+     "=C38*I11",
+     72288125
+    ],
+    [
+     "LoanSizing",
+     "C43",
+     "=C30",
+     5765000
+    ],
+    [
+     "LoanSizing",
+     "C44",
+     "=(C43/I12)/12",
+     369551.282051282
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 17,
+   "submission_live": 0,
+   "submission_hardcoded": 17,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "LoanSizing",
+     "C30",
+     "=C24+C25+C26+C28",
+     0
+    ],
+    [
+     "LoanSizing",
+     "C38",
+     "=C8*(1+C9)",
+     0
+    ],
+    [
+     "LoanSizing",
+     "C39",
+     "=C38*I11",
+     0
+    ],
+    [
+     "LoanSizing",
+     "C43",
+     "=C30",
+     0
+    ],
+    [
+     "LoanSizing",
+     "C44",
+     "=(C43/I12)/12",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  }
+ },
+ "16_01": {
+  "resaved": {
+   "golden_live_cells": 35,
+   "submission_live": 35,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 35,
+   "submission_live": 0,
+   "submission_hardcoded": 35,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DirectCap",
+     "C13",
+     "=SUM(C10:C12)",
+     3.25
+    ],
+    [
+     "DirectCap",
+     "C15",
+     "=D15/($C$5*$C$6*12)",
+     0.0953984287317621
+    ],
+    [
+     "DirectCap",
+     "C16",
+     "=D16/($C$5*$C$6*12)",
+     0.0415263748597082
+    ],
+    [
+     "DirectCap",
+     "C17",
+     "=D17/($C$5*$C$6*12)",
+     0.0650953984287318
+    ],
+    [
+     "DirectCap",
+     "C18",
+     "=D18/($C$5*$C$6*12)",
+     0.0280583613916947
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 35,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 35,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "16_02": {
+  "resaved": {
+   "golden_live_cells": 75,
+   "submission_live": 75,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 75,
+   "submission_live": 0,
+   "submission_hardcoded": 75,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "C11",
+     "=SUM(C7:C10)",
+     370
+    ],
+    [
+     "RentRoll",
+     "C21",
+     "=SUM(C16:C19)",
+     0
+    ],
+    [
+     "RentRoll",
+     "D11",
+     "=SUMPRODUCT(C7:C10,D7:D10)/C11",
+     824.013513513514
+    ],
+    [
+     "RentRoll",
+     "E7",
+     "=C7*D7",
+     28600
+    ],
+    [
+     "RentRoll",
+     "E8",
+     "=C8*D8",
+     105125
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 75,
+   "submission_live": 58,
+   "submission_hardcoded": 0,
+   "submission_empty": 17,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.7733,
+   "passed": true
+  }
+ },
+ "16_03": {
+  "resaved": {
+   "golden_live_cells": 6,
+   "submission_live": 6,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 6,
+   "submission_live": 0,
+   "submission_hardcoded": 6,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "J9",
+     "=H9/C9",
+     0.933333333333333
+    ],
+    [
+     "RentRoll",
+     "K9",
+     "=F9*C9*12",
+     1224000
+    ],
+    [
+     "RentRoll",
+     "L9",
+     "=-(F9-G9)*H9*12",
+     -23520
+    ],
+    [
+     "RentRoll",
+     "M9",
+     "=-F9*I9*12",
+     -81600
+    ],
+    [
+     "RentRoll",
+     "N9",
+     "=SUM(K9:M9)",
+     1118880
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 6,
+   "submission_live": 0,
+   "submission_hardcoded": 0,
+   "submission_empty": 6,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0,
+   "passed": true
+  }
+ },
+ "16_05": {
+  "resaved": {
+   "golden_live_cells": 56,
+   "submission_live": 56,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 56,
+   "submission_live": 0,
+   "submission_hardcoded": 56,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DirectCap",
+     "I21",
+     "=C21",
+     185000
+    ],
+    [
+     "DirectCap",
+     "I25",
+     "=I15+I22",
+     9438867.5
+    ],
+    [
+     "DirectCap",
+     "I26",
+     "=I25*-0.06",
+     -566332.05
+    ],
+    [
+     "DirectCap",
+     "I27",
+     "=I25+I26",
+     8872535.45
+    ],
+    [
+     "DirectCap",
+     "I40",
+     "=C40",
+     1680000
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 56,
+   "submission_live": 47,
+   "submission_hardcoded": 0,
+   "submission_empty": 9,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.8393,
+   "passed": true
+  }
+ },
+ "16_06": {
+  "resaved": {
+   "golden_live_cells": 102,
+   "submission_live": 102,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 102,
+   "submission_live": 0,
+   "submission_hardcoded": 102,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "C13",
+     "=SUM(C8:C12)",
+     388
+    ],
+    [
+     "RentRoll",
+     "D13",
+     "=SUMPRODUCT(C8:C12,D8:D12)/SUM(C8:C12)",
+     814.020618556701
+    ],
+    [
+     "RentRoll",
+     "E8",
+     "=C8*D8",
+     24960
+    ],
+    [
+     "RentRoll",
+     "E9",
+     "=C9*D9",
+     110960
+    ],
+    [
+     "RentRoll",
+     "E10",
+     "=C10*D10",
+     81420
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 102,
+   "submission_live": 31,
+   "submission_hardcoded": 0,
+   "submission_empty": 71,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.3039,
+   "passed": true
+  }
+ },
+ "16_07": {
+  "resaved": {
+   "golden_live_cells": 122,
+   "submission_live": 122,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 122,
+   "submission_live": 0,
+   "submission_hardcoded": 122,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "C10",
+     "=SUM(C6:C9)",
+     300
+    ],
+    [
+     "RentRoll",
+     "C15",
+     "=F6*C6*12",
+     1209600
+    ],
+    [
+     "RentRoll",
+     "C16",
+     "=-(F6-G6)*H6*12",
+     -13500
+    ],
+    [
+     "RentRoll",
+     "C17",
+     "=-F6*I6*12",
+     -75600
+    ],
+    [
+     "RentRoll",
+     "C18",
+     "=SUM(C15:C17)",
+     1120500
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 122,
+   "submission_live": 11,
+   "submission_hardcoded": 0,
+   "submission_empty": 111,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.0902,
+   "passed": true
+  }
+ },
+ "16_09": {
+  "resaved": {
+   "golden_live_cells": 106,
+   "submission_live": 106,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 106,
+   "submission_live": 0,
+   "submission_hardcoded": 106,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "Valuation",
+     "C4",
+     "=Occupancy_Data!B12",
+     180
+    ],
+    [
+     "Valuation",
+     "C5",
+     "=Occupancy_Data!C12",
+     1250
+    ],
+    [
+     "Valuation",
+     "H10",
+     "=I10/($C$4*$C$5)/12",
+     3.22
+    ],
+    [
+     "Valuation",
+     "H11",
+     "=I11/($C$4*$C$5)/12",
+     -0.0425422222222222
+    ],
+    [
+     "Valuation",
+     "H12",
+     "=I12/($C$4*$C$5)/12",
+     0
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 106,
+   "submission_live": 57,
+   "submission_hardcoded": 0,
+   "submission_empty": 49,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.5377,
+   "passed": true
+  }
+ },
+ "16_10": {
+  "resaved": {
+   "golden_live_cells": 88,
+   "submission_live": 88,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 88,
+   "submission_live": 0,
+   "submission_hardcoded": 88,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "DCF",
+     "C14",
+     "=SUM(C10:C13)",
+     2727000
+    ],
+    [
+     "DCF",
+     "C21",
+     "=SUM(C17:C20)",
+     345000
+    ],
+    [
+     "DCF",
+     "C24",
+     "=C14+C21",
+     3072000
+    ],
+    [
+     "DCF",
+     "C26",
+     "=SUM(C24:C25)",
+     3062000
+    ],
+    [
+     "DCF",
+     "C40",
+     "=SUM(C29:C35,C37:C39)",
+     1282000
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 88,
+   "submission_live": 43,
+   "submission_hardcoded": 0,
+   "submission_empty": 45,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.4886,
+   "passed": true
+  }
+ },
+ "16_11": {
+  "resaved": {
+   "golden_live_cells": 77,
+   "submission_live": 77,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 77,
+   "submission_live": 0,
+   "submission_hardcoded": 77,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "C11",
+     "=SUM(C7:C10)",
+     320
+    ],
+    [
+     "RentRoll",
+     "D11",
+     "=E11/C11",
+     883.90625
+    ],
+    [
+     "RentRoll",
+     "E11",
+     "=SUM(E7:E10)",
+     282850
+    ],
+    [
+     "RentRoll",
+     "F11",
+     "=SUMPRODUCT(F7:F10,C7:C10)/C11",
+     2327.5
+    ],
+    [
+     "RentRoll",
+     "G7",
+     "=F7/D7",
+     2.64
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 77,
+   "submission_live": 22,
+   "submission_hardcoded": 0,
+   "submission_empty": 55,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.2857,
+   "passed": true
+  }
+ },
+ "16_12": {
+  "resaved": {
+   "golden_live_cells": 64,
+   "submission_live": 64,
+   "submission_hardcoded": 0,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 1.0,
+   "passed": true
+  },
+  "pasted": {
+   "golden_live_cells": 64,
+   "submission_live": 0,
+   "submission_hardcoded": 64,
+   "submission_empty": 0,
+   "missing_sheets": [],
+   "examples": [
+    [
+     "RentRoll",
+     "C14",
+     "=SUM(C10:C13)",
+     280
+    ],
+    [
+     "RentRoll",
+     "D14",
+     "=SUMPRODUCT(D10:D13,C10:C13)/SUM(C10:C13)",
+     840.214285714286
+    ],
+    [
+     "RentRoll",
+     "E14",
+     "=SUMPRODUCT(E10:E13,C10:C13)/SUM(C10:C13)",
+     2677.5
+    ],
+    [
+     "RentRoll",
+     "F14",
+     "=SUMPRODUCT(F10:F13,C10:C13)/SUM(C10:C13)",
+     2641.875
+    ],
+    [
+     "RentRoll",
+     "G14",
+     "=SUM(G10:G13)",
+     266
+    ]
+   ],
+   "live_share": 0.0,
+   "passed": false
+  },
+  "unchanged": {
+   "golden_live_cells": 64,
+   "submission_live": 18,
+   "submission_hardcoded": 0,
+   "submission_empty": 46,
+   "missing_sheets": [],
+   "examples": [],
+   "live_share": 0.2812,
+   "passed": true
+  }
+ }
+}

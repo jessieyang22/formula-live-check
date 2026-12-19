@@ -1,0 +1,488 @@
+{
+  "01_01": {
+    "id": "01_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 107,
+    "formulas_without_cached_value": 0
+  },
+  "01_02": {
+    "id": "01_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 61,
+    "formulas_without_cached_value": 0
+  },
+  "01_03": {
+    "id": "01_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 59,
+    "formulas_without_cached_value": 0
+  },
+  "01_04": {
+    "id": "01_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 131,
+    "formulas_without_cached_value": 0
+  },
+  "01_05": {
+    "id": "01_05",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "01_06": {
+    "id": "01_06",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 160,
+    "formulas_without_cached_value": 0
+  },
+  "01_07": {
+    "id": "01_07",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 117,
+    "formulas_without_cached_value": 0
+  },
+  "01_08": {
+    "id": "01_08",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 63,
+    "formulas_without_cached_value": 0
+  },
+  "01_09": {
+    "id": "01_09",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 72,
+    "formulas_without_cached_value": 0
+  },
+  "02_01": {
+    "id": "02_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 27,
+    "formulas_without_cached_value": 0
+  },
+  "02_02": {
+    "id": "02_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 30,
+    "formulas_without_cached_value": 0
+  },
+  "02_03": {
+    "id": "02_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 49,
+    "formulas_without_cached_value": 0
+  },
+  "02_04": {
+    "id": "02_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 46,
+    "formulas_without_cached_value": 0
+  },
+  "02_05": {
+    "id": "02_05",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 72,
+    "formulas_without_cached_value": 0
+  },
+  "02_06": {
+    "id": "02_06",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 64,
+    "formulas_without_cached_value": 0
+  },
+  "03_01": {
+    "id": "03_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 56,
+    "formulas_without_cached_value": 0
+  },
+  "03_02": {
+    "id": "03_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "03_03": {
+    "id": "03_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 48,
+    "formulas_without_cached_value": 0
+  },
+  "03_04": {
+    "id": "03_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 43,
+    "formulas_without_cached_value": 0
+  },
+  "04_03": {
+    "id": "04_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 8,
+    "formulas_without_cached_value": 0
+  },
+  "04_04": {
+    "id": "04_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 36,
+    "formulas_without_cached_value": 0
+  },
+  "05_01": {
+    "id": "05_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 60,
+    "formulas_without_cached_value": 0
+  },
+  "05_02": {
+    "id": "05_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 51,
+    "formulas_without_cached_value": 0
+  },
+  "06_01": {
+    "id": "06_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 40,
+    "formulas_without_cached_value": 0
+  },
+  "06_02": {
+    "id": "06_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 56,
+    "formulas_without_cached_value": 0
+  },
+  "06_03": {
+    "id": "06_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 131,
+    "formulas_without_cached_value": 0
+  },
+  "06_05": {
+    "id": "06_05",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 24,
+    "formulas_without_cached_value": 0
+  },
+  "06_06": {
+    "id": "06_06",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "06_08": {
+    "id": "06_08",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 36,
+    "formulas_without_cached_value": 0
+  },
+  "06_11": {
+    "id": "06_11",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 28,
+    "formulas_without_cached_value": 0
+  },
+  "06_12": {
+    "id": "06_12",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 30,
+    "formulas_without_cached_value": 0
+  },
+  "06_14": {
+    "id": "06_14",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 68,
+    "formulas_without_cached_value": 0
+  },
+  "06_15": {
+    "id": "06_15",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 41,
+    "formulas_without_cached_value": 0
+  },
+  "06_19": {
+    "id": "06_19",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 105,
+    "formulas_without_cached_value": 0
+  },
+  "06_20": {
+    "id": "06_20",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "06_21": {
+    "id": "06_21",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 27,
+    "formulas_without_cached_value": 0
+  },
+  "06_22": {
+    "id": "06_22",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 42,
+    "formulas_without_cached_value": 0
+  },
+  "06_23": {
+    "id": "06_23",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 56,
+    "formulas_without_cached_value": 0
+  },
+  "06_24": {
+    "id": "06_24",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 39,
+    "formulas_without_cached_value": 0
+  },
+  "06_25": {
+    "id": "06_25",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 1,
+    "formulas_without_cached_value": 0
+  },
+  "07_02": {
+    "id": "07_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 45,
+    "formulas_without_cached_value": 0
+  },
+  "07_03": {
+    "id": "07_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 58,
+    "formulas_without_cached_value": 0
+  },
+  "08_01": {
+    "id": "08_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 40,
+    "formulas_without_cached_value": 0
+  },
+  "08_02": {
+    "id": "08_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "08_03": {
+    "id": "08_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 60,
+    "formulas_without_cached_value": 0
+  },
+  "09_01": {
+    "id": "09_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "09_02": {
+    "id": "09_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 198,
+    "formulas_without_cached_value": 0
+  },
+  "09_03": {
+    "id": "09_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 73,
+    "formulas_without_cached_value": 0
+  },
+  "10_02": {
+    "id": "10_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 27,
+    "formulas_without_cached_value": 0
+  },
+  "11_02": {
+    "id": "11_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 48,
+    "formulas_without_cached_value": 0
+  },
+  "11_03": {
+    "id": "11_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "11_04": {
+    "id": "11_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 28,
+    "formulas_without_cached_value": 0
+  },
+  "13_01": {
+    "id": "13_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "13_02": {
+    "id": "13_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 74,
+    "formulas_without_cached_value": 0
+  },
+  "13_03": {
+    "id": "13_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 83,
+    "formulas_without_cached_value": 0
+  },
+  "13_04": {
+    "id": "13_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 71,
+    "formulas_without_cached_value": 0
+  },
+  "13_05": {
+    "id": "13_05",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 74,
+    "formulas_without_cached_value": 0
+  },
+  "13_06": {
+    "id": "13_06",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 84,
+    "formulas_without_cached_value": 0
+  },
+  "13_07": {
+    "id": "13_07",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "13_08": {
+    "id": "13_08",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "14_01": {
+    "id": "14_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 131,
+    "formulas_without_cached_value": 0
+  },
+  "14_02": {
+    "id": "14_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 83,
+    "formulas_without_cached_value": 0
+  },
+  "14_03": {
+    "id": "14_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 55,
+    "formulas_without_cached_value": 0
+  },
+  "14_04": {
+    "id": "14_04",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 71,
+    "formulas_without_cached_value": 0
+  },
+  "14_05": {
+    "id": "14_05",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 65,
+    "formulas_without_cached_value": 0
+  },
+  "14_06": {
+    "id": "14_06",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 42,
+    "formulas_without_cached_value": 0
+  },
+  "14_07": {
+    "id": "14_07",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 47,
+    "formulas_without_cached_value": 0
+  },
+  "14_09": {
+    "id": "14_09",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 69,
+    "formulas_without_cached_value": 0
+  },
+  "15_01": {
+    "id": "15_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 21,
+    "formulas_without_cached_value": 0
+  },
+  "15_02": {
+    "id": "15_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 0,
+    "formulas_without_cached_value": 0
+  },
+  "15_03": {
+    "id": "15_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 17,
+    "formulas_without_cached_value": 0
+  },
+  "16_01": {
+    "id": "16_01",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 35,
+    "formulas_without_cached_value": 0
+  },
+  "16_02": {
+    "id": "16_02",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 76,
+    "formulas_without_cached_value": 0
+  },
+  "16_03": {
+    "id": "16_03",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 7,
+    "formulas_without_cached_value": 0
+  },
+  "16_05": {
+    "id": "16_05",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 56,
+    "formulas_without_cached_value": 0
+  },
+  "16_06": {
+    "id": "16_06",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 104,
+    "formulas_without_cached_value": 0
+  },
+  "16_07": {
+    "id": "16_07",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 123,
+    "formulas_without_cached_value": 0
+  },
+  "16_09": {
+    "id": "16_09",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 109,
+    "formulas_without_cached_value": 0
+  },
+  "16_10": {
+    "id": "16_10",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 91,
+    "formulas_without_cached_value": 0
+  },
+  "16_11": {
+    "id": "16_11",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 77,
+    "formulas_without_cached_value": 0
+  },
+  "16_12": {
+    "id": "16_12",
+    "source": "grader_recalc_mirror",
+    "formulas_replaced": 65,
+    "formulas_without_cached_value": 0
+  }
+}

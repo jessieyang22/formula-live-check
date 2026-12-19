@@ -1,0 +1,477 @@
+{
+ "01_01": {
+  "live_cells": 107,
+  "input": "'BondAccounting'!K5",
+  "moved_cells": 56,
+  "input_value": -1000
+ },
+ "01_02": {
+  "live_cells": 58,
+  "input": "'OID_Bond'!C10",
+  "moved_cells": 13,
+  "input_value": 500
+ },
+ "01_03": {
+  "live_cells": 59,
+  "input": "'ZeroCouponBond'!C13",
+  "moved_cells": 17,
+  "input_value": 0.35
+ },
+ "01_04": {
+  "live_cells": 128,
+  "input": "'OID_Bond'!D13",
+  "moved_cells": 19,
+  "input_value": 0.35
+ },
+ "01_05": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "01_06": {
+  "live_cells": 138,
+  "input": "'BondAccounting'!C9",
+  "moved_cells": 47,
+  "input_value": 750
+ },
+ "01_07": {
+  "live_cells": 111,
+  "input": "'BondAccounting'!L12",
+  "moved_cells": 55,
+  "input_value": 0.02191435930046551
+ },
+ "01_08": {
+  "live_cells": 63,
+  "input": "'BondAccounting'!C8",
+  "moved_cells": 20,
+  "input_value": 900
+ },
+ "01_09": {
+  "live_cells": 72,
+  "input": "'BondAccounting'!K5",
+  "moved_cells": 39,
+  "input_value": -1500
+ },
+ "02_01": {
+  "live_cells": 27,
+  "input": "'Revenue_Analysis'!C14",
+  "moved_cells": 3,
+  "input_value": 0.008
+ },
+ "02_02": {
+  "live_cells": 30,
+  "input": "'DebtWaterfall'!B12",
+  "moved_cells": 3,
+  "input_value": 600
+ },
+ "02_03": {
+  "live_cells": 49,
+  "input": "'DebtWaterfall'!C15",
+  "moved_cells": 1,
+  "input_value": -110
+ },
+ "02_04": {
+  "live_cells": 46,
+  "input": "'DebtWaterfall'!B9",
+  "moved_cells": 19,
+  "input_value": 3800
+ },
+ "02_05": {
+  "live_cells": 72,
+  "input": "'DebtWaterfall'!C12",
+  "moved_cells": 21,
+  "input_value": 580
+ },
+ "02_06": {
+  "live_cells": 64,
+  "input": "'DebtWaterfall'!B13",
+  "moved_cells": 14,
+  "input_value": 1250
+ },
+ "03_01": {
+  "live_cells": 51,
+  "input": "'M&A_Consolidation'!C6",
+  "moved_cells": 9,
+  "input_value": 130
+ },
+ "03_02": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "03_03": {
+  "live_cells": 46,
+  "input": "'Consolidation'!C6",
+  "moved_cells": 13,
+  "input_value": 150
+ },
+ "03_04": {
+  "live_cells": 43,
+  "input": "'Consolidation'!E15",
+  "moved_cells": 13,
+  "input_value": 195
+ },
+ "04_03": {
+  "live_cells": 8,
+  "input": "'FCF_Calculation'!E15",
+  "moved_cells": 8,
+  "input_value": 73.4
+ },
+ "04_04": {
+  "live_cells": 36,
+  "input": "'FCF_Calc'!C13",
+  "moved_cells": 16,
+  "input_value": 82
+ },
+ "05_01": {
+  "live_cells": 60,
+  "input": "'DeferredTax'!I3",
+  "moved_cells": 28,
+  "input_value": 0.35
+ },
+ "05_02": {
+  "live_cells": 51,
+  "input": "'DeferredTax'!D8",
+  "moved_cells": 21,
+  "input_value": 120
+ },
+ "06_01": {
+  "live_cells": 40,
+  "input": "'IncomeStmt'!D10",
+  "moved_cells": 3,
+  "input_value": 33005
+ },
+ "06_02": {
+  "live_cells": 56,
+  "input": "'WC_Forecast'!C14",
+  "moved_cells": 3,
+  "input_value": 1800
+ },
+ "06_03": {
+  "live_cells": 131,
+  "input": "'iPhone_Revenue_Build'!G31",
+  "moved_cells": 5,
+  "input_value": 0.1
+ },
+ "06_05": {
+  "live_cells": 24,
+  "input": "'WorkingCapital'!C10",
+  "moved_cells": 0,
+  "input_value": 0.035
+ },
+ "06_06": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "06_08": {
+  "live_cells": 36,
+  "input": "'WorkingCapital_Forecast'!C10",
+  "moved_cells": 4,
+  "input_value": 45
+ },
+ "06_11": {
+  "live_cells": 17,
+  "input": "'WC_Forecast'!E25",
+  "moved_cells": 2,
+  "input_value": 5920
+ },
+ "06_12": {
+  "live_cells": 30,
+  "input": "'CashFlow_Build'!C27",
+  "moved_cells": 12,
+  "input_value": -0.15
+ },
+ "06_14": {
+  "live_cells": 68,
+  "input": "'SegmentRevenue'!C9",
+  "moved_cells": 9,
+  "input_value": 4850
+ },
+ "06_15": {
+  "live_cells": 41,
+  "input": "'WorkingCapital'!C7",
+  "moved_cells": 5,
+  "input_value": 6200
+ },
+ "06_19": {
+  "live_cells": 105,
+  "input": "'IncomeStatement'!D8",
+  "moved_cells": 47,
+  "input_value": 291.6
+ },
+ "06_20": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "06_21": {
+  "live_cells": 27,
+  "input": "'WorkingCapital'!E11",
+  "moved_cells": 11,
+  "input_value": 7165
+ },
+ "06_22": {
+  "live_cells": 42,
+  "input": "'RevenueBuild'!D25",
+  "moved_cells": 3,
+  "input_value": 0.7
+ },
+ "06_23": {
+  "live_cells": 56,
+  "input": "'WorkingCapital'!E12",
+  "moved_cells": 11,
+  "input_value": 8100
+ },
+ "06_24": {
+  "live_cells": 39,
+  "input": "'RevenueBuild'!C11",
+  "moved_cells": 29,
+  "input_value": 142
+ },
+ "06_25": {
+  "live_cells": 1,
+  "input": "'RevenueDrivers'!F50",
+  "moved_cells": 1,
+  "input_value": 5250
+ },
+ "07_02": {
+  "live_cells": 45,
+  "input": "'EquityMethod'!D10",
+  "moved_cells": 5,
+  "input_value": 6000
+ },
+ "07_03": {
+  "live_cells": 58,
+  "input": "'EquityMethod'!C15",
+  "moved_cells": 11,
+  "input_value": 4.2
+ },
+ "08_01": {
+  "live_cells": 40,
+  "input": "'DebtSchedule'!J3",
+  "moved_cells": 14,
+  "input_value": 0.055
+ },
+ "08_02": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "08_03": {
+  "live_cells": 60,
+  "input": "'IncomeProjection'!C8",
+  "moved_cells": 10,
+  "input_value": 38500
+ },
+ "09_01": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "09_02": {
+  "live_cells": 198,
+  "input": "'SharedData'!C9",
+  "moved_cells": 74,
+  "input_value": 0.25
+ },
+ "09_03": {
+  "live_cells": 73,
+  "input": "'Sheet'!D18",
+  "moved_cells": 42,
+  "input_value": 180
+ },
+ "10_02": {
+  "live_cells": 27,
+  "input": "'EPS_Accretion'!D17",
+  "moved_cells": 8,
+  "input_value": 0.25
+ },
+ "11_02": {
+  "live_cells": 48,
+  "input": "'PPA'!D11",
+  "moved_cells": 32,
+  "input_value": 145
+ },
+ "11_03": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "11_04": {
+  "live_cells": 28,
+  "input": "'PPA'!C13",
+  "moved_cells": 21,
+  "input_value": 150
+ },
+ "13_01": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "13_02": {
+  "live_cells": 74,
+  "input": "'Financial_Normalization'!D7",
+  "moved_cells": 44,
+  "input_value": 312.8
+ },
+ "13_03": {
+  "live_cells": 83,
+  "input": "'FinancialNormalization'!C8",
+  "moved_cells": 30,
+  "input_value": 320
+ },
+ "13_04": {
+  "live_cells": 66,
+  "input": "'Normalize_Adjustments'!C6",
+  "moved_cells": 46,
+  "input_value": 280
+ },
+ "13_05": {
+  "live_cells": 74,
+  "input": "'Normalize'!D7",
+  "moved_cells": 43,
+  "input_value": 310
+ },
+ "13_06": {
+  "live_cells": 84,
+  "input": "'FinancialNormalization'!E8",
+  "moved_cells": 54,
+  "input_value": 465
+ },
+ "13_07": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "13_08": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "14_01": {
+  "live_cells": 131,
+  "input": "'DCF_Analysis'!C18",
+  "moved_cells": 48,
+  "input_value": 0.0275
+ },
+ "14_02": {
+  "live_cells": 83,
+  "input": "'OpEx_Projection'!C8",
+  "moved_cells": 12,
+  "input_value": 0.0325
+ },
+ "14_03": {
+  "live_cells": 55,
+  "input": "'NOI_Projection'!C32",
+  "moved_cells": 9,
+  "input_value": 0.045
+ },
+ "14_04": {
+  "live_cells": 71,
+  "input": "'OpEx_Projection'!C10",
+  "moved_cells": 12,
+  "input_value": 0.0325
+ },
+ "14_05": {
+  "live_cells": 65,
+  "input": "'NOI_Projection'!C11",
+  "moved_cells": 0,
+  "input_value": 0.0225
+ },
+ "14_06": {
+  "live_cells": 42,
+  "input": "'OpEx_Projection'!C8",
+  "moved_cells": 0,
+  "input_value": 0.025
+ },
+ "14_07": {
+  "live_cells": 46,
+  "input": "'RentRoll'!C10",
+  "moved_cells": 9,
+  "input_value": 1850
+ },
+ "14_09": {
+  "live_cells": 69,
+  "input": "'Revenue_Projection'!C12",
+  "moved_cells": 6,
+  "input_value": 0.015
+ },
+ "15_01": {
+  "live_cells": 21,
+  "input": "'DebtAnalysis'!C5",
+  "moved_cells": 8,
+  "input_value": 350
+ },
+ "15_02": {
+  "live_cells": 0,
+  "input": null,
+  "moved_cells": 0
+ },
+ "15_03": {
+  "live_cells": 17,
+  "input": "'LoanSizing'!C5",
+  "moved_cells": 6,
+  "input_value": 320
+ },
+ "16_01": {
+  "live_cells": 35,
+  "input": "'DirectCap'!C5",
+  "moved_cells": 30,
+  "input_value": 450
+ },
+ "16_02": {
+  "live_cells": 75,
+  "input": "'Assumptions'!C25",
+  "moved_cells": 0,
+  "input_value": 0.025
+ },
+ "16_03": {
+  "live_cells": 6,
+  "input": "'RentRoll'!F9",
+  "moved_cells": 3,
+  "input_value": 1700
+ },
+ "16_05": {
+  "live_cells": 56,
+  "input": "'RentRoll'!E8",
+  "moved_cells": 9,
+  "input_value": 1650
+ },
+ "16_06": {
+  "live_cells": 102,
+  "input": "'Valuation'!C6",
+  "moved_cells": 24,
+  "input_value": 388
+ },
+ "16_07": {
+  "live_cells": 122,
+  "input": "'RentRoll'!F6",
+  "moved_cells": 31,
+  "input_value": 2100
+ },
+ "16_09": {
+  "live_cells": 106,
+  "input": "'Occupancy_Data'!B8",
+  "moved_cells": 39,
+  "input_value": 65
+ },
+ "16_10": {
+  "live_cells": 88,
+  "input": "'DCF'!C4",
+  "moved_cells": 20,
+  "input_value": 280
+ },
+ "16_11": {
+  "live_cells": 77,
+  "input": "'DCF'!C5",
+  "moved_cells": 26,
+  "input_value": 320
+ },
+ "16_12": {
+  "live_cells": 64,
+  "input": "'RentRoll'!E10",
+  "moved_cells": 15,
+  "input_value": 1950
+ }
+}
