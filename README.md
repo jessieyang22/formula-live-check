@@ -13,7 +13,9 @@ This is an independent build from public information. It is not affiliated with 
 ## Headline
 
 <!-- numbers:start -->
-A workbook with zero formulas, holding only the golden values, gets full credit from the official grader on 144 of 148 tasks (97.3%). That includes all 51 Template tasks whose instructions ask for formulas outright. The liveness check flags the pasted copy on all 133 of those full-credit tasks that have live formulas to check, and it raises 0 false flags on the golden workbooks.
+A workbook with zero formulas, holding only the golden values, gets full credit from the official SpreadsheetBench 2 grader on 144 of 148 Template and Financial_Model tasks (97.3%). The golden workbook passes all 148 and the untouched input passes none, so the grader runs correctly here. The 144 include all 51 Template tasks whose instruction says "Ensure that all formulas, references, and calculations are correct." When the pasted values come from my own separate LibreOffice run, the copy still gets full credit on 141 of 148.
+
+The liveness numbers are a sanity check. A copy with no formulas fails any test that asks for formulas. The check flags it on all 133 full-credit tasks that have live golden formulas to check, with 0 flags on the golden workbooks. The point is that a check this cheap closes the gap.
 
 | Metric | Template | Financial_Model | Total |
 |---|---|---|---|
@@ -25,6 +27,7 @@ A workbook with zero formulas, holding only the golden values, gets full credit 
 | ...of those, the instruction mentions formulas | `template_tasks_pasted_full_credit_instruction_mentions_formula=51` | `financial_model_tasks_pasted_full_credit_instruction_mentions_formula=0` | `total_tasks_pasted_full_credit_instruction_mentions_formula=51` |
 | ...of those, golden has live formulas in graded cells | `template_tasks_pasted_full_credit_with_live_cells=70` | `financial_model_tasks_pasted_full_credit_with_live_cells=63` | `total_tasks_pasted_full_credit_with_live_cells=133` |
 | ...of those, the liveness check flags the pasted copy | `template_tasks_livecheck_flags_pasted=70` | `financial_model_tasks_livecheck_flags_pasted=63` | `total_tasks_livecheck_flags_pasted=133` (`total_pct_flagged_of_pasted_credit_with_live=100.0`%) |
+| Pasted copy full credit, values from my own separate recalc | `template_tasks_pasted_ownrecalc_full_credit=81` | `financial_model_tasks_pasted_ownrecalc_full_credit=60` | `total_tasks_pasted_ownrecalc_full_credit=141` |
 | Liveness check false flags on the golden workbook | `template_livecheck_false_flags_on_golden=0` | `financial_model_livecheck_false_flags_on_golden=0` | `total_livecheck_false_flags_on_golden=0` |
 <!-- numbers:end -->
 
@@ -64,7 +67,7 @@ For each distinct golden workbook, `flc/shock.py` raised the single most referen
 | Graded cells that moved more than 1% | `template_shock_moved_cells=1321` | `financial_model_shock_moved_cells=26746` | `total_shock_moved_cells=28067` (`total_pct_shock_cells_moved=2.8`%) |
 <!-- numbers:end -->
 
-One 10% change moved 28,067 graded cells past the grader's tolerance. In the pasted copy every one of them keeps its old value. The share is small because a single input feeds a small part of a large model. A real analyst changes many inputs.
+Across the 97 workbooks, one 10% change per workbook moved 28,067 graded cells past the grader's tolerance. In the pasted copy every one of them keeps its old value. The share is small because a single input feeds a small part of a large model. A real analyst changes many inputs.
 
 Examples from Template. In task 16_10 (a DCF), raising `DCF!C4` (units, 280) moved 20 of 88 live graded cells. In task 01_01 (bond accounting), raising the most referenced input moved 56 of 107.
 
@@ -91,7 +94,7 @@ bash scripts/fetch.sh            # dataset (sha256 pinned) + official grader at 
 bash run_all.sh                  # full rerun, about 1 to 2 hours with LibreOffice
 ```
 
-Check one submission:
+To check one submission, run this.
 
 ```bash
 .venv/bin/python -m flc.livecheck path/to/golden.xlsx path/to/output.xlsx "'BondAccounting'!B2:N37"
@@ -107,4 +110,4 @@ Check one submission:
 
 ## Data and license
 
-SpreadsheetBench 2 Verified is from [KAKA22/SpreadsheetBench-v2](https://huggingface.co/datasets/KAKA22/SpreadsheetBench-v2) (MIT on the dataset card), by Zhu et al. ([arXiv 2606.29955](https://arxiv.org/abs/2606.29955)). No workbook from it is committed here. `scripts/fetch.sh` downloads it and checks its sha256. The grader repository has no license file, so none of its code is copied here. It is cloned at run time. This repo's own code is MIT.
+SpreadsheetBench 2 Verified is from [KAKA22/SpreadsheetBench-v2](https://huggingface.co/datasets/KAKA22/SpreadsheetBench-v2) (MIT on the dataset card), by Zhu et al. ([arXiv 2606.29955](https://arxiv.org/abs/2606.29955)). No workbook from it is committed here. `scripts/fetch.sh` downloads it and checks its sha256. The grader repository has no license file, so none of its code is copied here. It is cloned at run time and imported (`recalc.py`) or run (`run.sh`) from that clone. This repo's own code is MIT.

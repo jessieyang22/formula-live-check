@@ -29,21 +29,12 @@ from openpyxl.utils.cell import column_index_from_string, get_column_letter, coo
 
 # ---------- answer_position parsing ----------
 
+_PART_RE = re.compile(r"(?:'(?:[^']|'')*'|[^,'])+")
+
+
 def split_answer_position(answer_position: str) -> list[str]:
-    """Split "'A,B'!B2:C3,'Other'!D4" on commas outside single quotes."""
-    parts, cur, in_quote = [], "", False
-    for ch in answer_position:
-        if ch == "'":
-            in_quote = not in_quote
-        if ch == "," and not in_quote:
-            if cur.strip():
-                parts.append(cur.strip())
-            cur = ""
-        else:
-            cur += ch
-    if cur.strip():
-        parts.append(cur.strip())
-    return parts
+    """Split "'A,B'!B2:C3,'Other'!D4" on commas that sit outside quoted sheet names."""
+    return [m.group(0).strip() for m in _PART_RE.finditer(answer_position) if m.group(0).strip()]
 
 
 def expand_range(rng: str) -> list[str]:

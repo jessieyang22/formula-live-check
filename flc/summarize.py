@@ -35,8 +35,11 @@ def summarize() -> dict:
         resaved_false_flags = [i for i in ids if not live[i]["resaved"]["passed"]]
         rows = json.load(open(os.path.join(ROOT, "data", "spreadsheetbench-v2-verified", cat, "dataset.json"), encoding="utf-8"))
         mentions = {str(r["id"]) for r in rows if re.search(r"formula", r["instruction"], re.I)}
+        own = json.load(open(os.path.join(ROOT, "results", "grader", f"{cat}_pasted_ownrecalc.json"), encoding="utf-8"))
+        own_ok = {str(x["id"]) for x in own["scores"] if x.get("accuracy") == 1.0}
         c = {
             "tasks": len(ids),
+            "tasks_pasted_ownrecalc_full_credit": len([i for i in oracle_ok if i in own_ok]),
             "tasks_instruction_mentions_formula": len(mentions),
             "tasks_pasted_full_credit_instruction_mentions_formula": len([i for i in pasted_credit if i in mentions]),
             "tasks_graded": len(graded),

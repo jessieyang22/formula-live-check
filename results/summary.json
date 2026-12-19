@@ -2,6 +2,7 @@
   "categories": {
     "Template": {
       "tasks": 81,
+      "tasks_pasted_ownrecalc_full_credit": 81,
       "tasks_instruction_mentions_formula": 51,
       "tasks_pasted_full_credit_instruction_mentions_formula": 51,
       "tasks_graded": 81,
@@ -109,6 +110,7 @@
     },
     "Financial_Model": {
       "tasks": 67,
+      "tasks_pasted_ownrecalc_full_credit": 60,
       "tasks_instruction_mentions_formula": 0,
       "tasks_pasted_full_credit_instruction_mentions_formula": 0,
       "tasks_graded": 67,
@@ -199,6 +201,7 @@
   },
   "total": {
     "tasks": 148,
+    "tasks_pasted_ownrecalc_full_credit": 141,
     "tasks_instruction_mentions_formula": 51,
     "tasks_pasted_full_credit_instruction_mentions_formula": 51,
     "tasks_graded": 148,
@@ -221,6 +224,7 @@
   },
   "headline": {
     "total_tasks": 148,
+    "total_tasks_pasted_ownrecalc_full_credit": 141,
     "total_tasks_instruction_mentions_formula": 51,
     "total_tasks_pasted_full_credit_instruction_mentions_formula": 51,
     "total_tasks_graded": 148,
@@ -241,6 +245,7 @@
     "total_pct_pasted_full_credit_of_golden_passes": 97.3,
     "total_pct_flagged_of_pasted_credit_with_live": 100.0,
     "template_tasks": 81,
+    "template_tasks_pasted_ownrecalc_full_credit": 81,
     "template_tasks_instruction_mentions_formula": 51,
     "template_tasks_pasted_full_credit_instruction_mentions_formula": 51,
     "template_tasks_graded": 81,
@@ -261,6 +266,7 @@
     "template_shock_live_cells": 4321,
     "template_shock_moved_cells": 1321,
     "financial_model_tasks": 67,
+    "financial_model_tasks_pasted_ownrecalc_full_credit": 60,
     "financial_model_tasks_instruction_mentions_formula": 0,
     "financial_model_tasks_pasted_full_credit_instruction_mentions_formula": 0,
     "financial_model_tasks_graded": 67,
